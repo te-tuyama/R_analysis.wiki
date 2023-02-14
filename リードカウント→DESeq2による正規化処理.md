@@ -52,7 +52,7 @@ data2 <- column_to_rownames(data,var = "Geneid") %>%
 
 
 ```
-#group データの作成
+#group
 group <- data.frame(con = factor(c("mock","mock","mock","inf","inf","inf")))
 
 #正規化
