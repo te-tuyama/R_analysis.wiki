@@ -4,7 +4,7 @@
 
 1. GO解析用にgene IDの小数点以下を削る
 
-1. clusterprofilerで解析する
+1. clusterprofilerで解析、プロットする
 
 
 ***
