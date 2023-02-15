@@ -63,6 +63,9 @@ result <- as.data.frame(res)
 これでresultにDESeq2による正規化後、各遺伝子におけるmock群とinf群の発現変動比やpadjが算出される
 
 
+![image](https://user-images.githubusercontent.com/66586471/218946966-f310b777-d117-4ce1-a7e6-7951596f679e.png)
+
+
 ## 注意点
 
 * 低発現量遺伝子の扱い
