@@ -1,19 +1,8 @@
-## 用意するもの
+## 必要なパッケージ
 
-・カウントデータ(.csvまたは.tsv形式、ここではfeaturecountsからの出力を想定)
+・DESeq2(1.36.0)
 
-・パッケージのインストール
-
-```
-#DESeq2
-if (!require("BiocManager", quietly = TRUE))
-    install.packages("BiocManager")
-
-BiocManager::install("DESeq2")
-
-#tidyverse
-install.packages("tidyverse")
-```
+・tidyverse(1.3.1)
 
 ## 解析手順
 
