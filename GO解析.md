@@ -106,6 +106,9 @@ clusterProfiler::dotplot(ego)
 
 画像が出力される。
 
+***
+
+
 他にもいろんなプロットができる。
 
 [マニュアル](https://yulab-smu.top/biomedical-knowledge-mining-book/index.html)
