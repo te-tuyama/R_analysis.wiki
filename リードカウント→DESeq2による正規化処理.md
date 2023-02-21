@@ -24,7 +24,7 @@ library("DESeq2")
 library(tidyverse)
 
 #カウントデータの読み込み
-data <- read_tsv("./A549/A549_GRCh38_counts.tsv") %>%
+data <- read_tsv("./sample/sample_counts.tsv") %>%
   select(1,7:12) %>%
   as.data.frame()
 
